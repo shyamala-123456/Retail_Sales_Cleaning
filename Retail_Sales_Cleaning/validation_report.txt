@@ -1,0 +1,18 @@
+PROJECT: Clean Transaction Records
+
+Test Case 1: Duplicate Order ID
+Expected Result: Duplicate Order ID should be identified.
+Observed Result: Duplicate Order ID 103 was identified and removed.
+Evidence: Duplicate records checked using Pandas.
+
+Test Case 2: Invalid Date
+Expected Result: Invalid dates should be identified.
+Observed Result: Invalid date in Order ID 104 was identified.
+Evidence: Date validation performed using Pandas.
+
+Test Case 3: Missing Price
+Expected Result: Missing prices should be identified.
+Observed Result: Missing price in Order ID 105 was identified.
+Evidence: Missing values checked using Pandas.
+
+Result: All three validation cases were checked.

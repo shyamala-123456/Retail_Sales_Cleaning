@@ -1,0 +1,4 @@
+Issue,Description,Action Taken,Status
+Duplicate Order ID,Order ID 103 repeated,Removed duplicate record,Completed
+Invalid Date,Invalid date in Order ID 104,Removed invalid record,Completed
+Missing Price,Price missing in Order ID 105,Removed incomplete record,Completed
